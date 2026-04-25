@@ -1,0 +1,23 @@
+logging:
+  level: INFO
+
+http:
+  timeout_seconds: 30
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
+
+behavior:
+  random_delay_seconds:
+    min: 0.8
+    max: 2.4
+
+targets:
+  - name: "example_static"
+    mode: "static"   # static | dynamic
+    url: "https://example.com"
+    selectors:
+      title_xpath: "//h1"
+  - name: "example_dynamic"
+    mode: "dynamic"
+    url: "https://example.com"
+    selectors:
+      title_xpath: "//h1"
